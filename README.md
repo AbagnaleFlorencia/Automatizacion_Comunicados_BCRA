@@ -21,3 +21,7 @@ El workflow sigue una lógica de triaje inteligente:
 - **Eficiencia:** 90% de reducción en el tiempo de análisis manual.
 - **Escalabilidad:** Trazabilidad total de procesos legales corporativos.
 - **Disponibilidad:** Monitoreo 24/7 sin intervención humana.
+
+
+https://github.com/user-attachments/assets/83afd779-4b79-45b5-a10e-25a22803b8e0
+
